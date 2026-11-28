@@ -1,0 +1,2 @@
+[functions.febrina-api]
+verify_jwt = false
