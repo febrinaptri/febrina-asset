@@ -255,7 +255,7 @@
           <button class="acquisition-tab" type="button" role="tab" aria-selected="false" aria-controls="acquisition-tab-history" data-acquisition-tab="history">Riwayat</button>
         </div>
         <p class="acquisition-config-status" id="acquisition-config-status" role="status">Memeriksa konfigurasi akun perolehan...</p>
-        <p class="acquisition-security-note">Perhatian: operasi ini dijalankan backend dengan service role. Login aplikasi saat ini tidak diverifikasi oleh server; jangan mengekspos backend ini ke publik sebelum ada access control server dari deployment.</p>
+        <p class="acquisition-security-note">Perhatian: operasi perolehan melalui Supabase Edge Function memverifikasi token sesi di server. Beberapa fitur lama yang mengakses Supabase REST secara langsung tetap mengikuti kebijakan akses anon/RLS; login aplikasi tidak melindungi seluruh fitur.</p>
         <details class="acquisition-config-details">
           <summary>Lihat akun penampung dan pemetaan akun aset</summary>
           <div class="report-table-frame"><div class="table-scroll">
